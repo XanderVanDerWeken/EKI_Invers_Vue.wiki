@@ -1,0 +1,3 @@
+Der Server hat einen Main Thread, welcher sich vorallem um die Rest-Anfragen kümmert.\
+Zusätzlich gibt es einen Game Thread, welcher an die playGame() Methode geknüpft ist. \
+Dies ist darauf zu verschulden, dass der Game Loop sonst den Thread einnehmen würde, und es unmöglich wäre Daten vom Server abzufragen, für das Updaten des User Interfaces. Vorallem aber auch musste aufgepasst werden, dass bei der Eingabe von Nutzereingaben keine Konflikte entstehen. Wie zum Beispiel am Punkt make Move wenn der Nutzer dran ist.
